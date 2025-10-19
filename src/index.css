@@ -1,0 +1,90 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    /* Space Cadet - Primary Dark Blue */
+    --background: 30 18% 92%;
+    --foreground: 210 31% 21%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 210 31% 21%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 210 31% 21%;
+
+    /* Space Cadet as Primary */
+    --primary: 210 31% 21%;
+    --primary-foreground: 30 18% 92%;
+
+    /* Slate Gray as Secondary */
+    --secondary: 174 20% 47%;
+    --secondary-foreground: 0 0% 100%;
+
+    /* Tan as Muted */
+    --muted: 30 40% 67%;
+    --muted-foreground: 210 31% 21%;
+
+    /* Coffee as Accent */
+    --accent: 9 53% 47%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 351 46% 30%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 174 20% 80%;
+    --input: 174 20% 80%;
+    --ring: 174 20% 47%;
+
+    --radius: 0.75rem;
+  }
+
+  .dark {
+    /* Space Cadet as Background in Dark */
+    --background: 210 31% 21%;
+    --foreground: 30 18% 92%;
+
+    --card: 210 28% 25%;
+    --card-foreground: 30 18% 92%;
+
+    --popover: 210 28% 25%;
+    --popover-foreground: 30 18% 92%;
+
+    /* Tan as Primary in Dark */
+    --primary: 30 40% 67%;
+    --primary-foreground: 210 31% 21%;
+
+    /* Slate Gray stays as Secondary */
+    --secondary: 174 20% 35%;
+    --secondary-foreground: 30 18% 92%;
+
+    --muted: 210 28% 30%;
+    --muted-foreground: 174 20% 70%;
+
+    /* Coffee as Accent */
+    --accent: 9 53% 47%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 351 46% 45%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 210 28% 30%;
+    --input: 210 28% 30%;
+    --ring: 30 40% 67%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
